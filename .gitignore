@@ -1,0 +1,23 @@
+#pycharm
+.idea/
+.Ds_store/
+.files/
+.app01/
+
+_pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff:
+local_settings.py
+tracer/local_settings.py
+*.sqlite3
+media/
+
+# database migrations
+*/migrations/*.py
+!*/migrations/__init__.py
+# scripts
+web/
+scripts/cos_delete_demo.py
+scripts/cos_upload_demo.py

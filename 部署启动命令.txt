@@ -1,0 +1,18 @@
+1.
+cd /data/env/pyweb/bin
+source activate
+
+2.
+cd /usr/local/nginx/sbin
+./nginx
+
+3.
+cd /data/wwwroot/tracer/
+python3 manage.py runserver 127.0.0.1:8002
+
+tip:
+ps -ef |grep uwsgi
+网卡
+systemctl stop NetworkManager
+systemctl disable NetworkManager
+systemctl restart network
